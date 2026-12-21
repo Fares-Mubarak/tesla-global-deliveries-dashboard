@@ -4,7 +4,7 @@
 
 This project uses **simulated practice data**, not Tesla disclosures.
 
-[Dashboard workbook](Excel_Project/Tesla_Global_Deliveries_Dashboard.xlsx) · [Raw workbook](Dataset/tesla_deliveries_dataset_2015_2025.xlsx) · [Portfolio case study](https://fares-mubarak-portfolio.pages.dev/case-studies/delivery-dashboard.html)
+[Dashboard workbook](Excel_Project/Tesla_Global_Deliveries_Dashboard.xlsx) · [Raw workbook](Dataset/tesla_deliveries_dataset_2015_2025.xlsx) · [Portfolio case study](https://fares-mubarak-portfolio.netlify.app/case-studies/delivery-dashboard.html)
 
 ## What the reconciliation found
 
